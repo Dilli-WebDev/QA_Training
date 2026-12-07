@@ -2,7 +2,7 @@
 
 This repository is a personal learning space for Java, built as part of QA training.
 It documents my step-by-step journey from **Java basics to intermediate** concepts, with
-small programs and exercises added as I progress.
+small programs and exercises added as I Progress.
 
 > Goal: build a solid Java foundation that can later be applied to test automation
 > (Selenium, RestAssured, TestNG/JUnit, etc.).
